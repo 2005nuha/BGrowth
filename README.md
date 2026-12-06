@@ -159,7 +159,14 @@ Build and runtime verification are not represented as passing here. A reachable,
 
 ## Project & contributors
 
-**B-Growth** was developed as a collaborative project. This repository showcases the Android implementation and the mobile development work of [Nuha Alhaddad](https://github.com/2005nuha), alongside the contributions of the project team.
+**B-Growth** was developed as a collaborative project initiated by Nuha Alhaddad. The following credits describe the contributions to this Android repository, rather than ownership of the entire team project.
+
+| Contributor | Role & contribution |
+| --- | --- |
+| [Nuha Alhaddad](https://github.com/2005nuha) | **Project Initiator & Lead Android Developer** — originated the product idea, led the Android implementation, developed its core features, and continued the API integration across the remaining screens. |
+| [Baraa Elhdad](https://github.com/Baraaelh) | **Technical Contributor** — assisted with the initial backend integration of one Android screen ([integration commit](https://github.com/2005nuha/BGrowth/commit/86beaa37)). |
+
+The project also benefited from the wider B-Growth team's work. See the organization and backend repository for the other components.
 
 - [B-Growth organization](https://github.com/BGrowth-org)
 - [Backend and API repository](https://github.com/BGrowth-org/Bach-end)
